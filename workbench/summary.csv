@@ -1,0 +1,6 @@
+condition,runs,combined_states,mean_states,all_four_orientations,reached_max_control
+shared,192,4221,137.703,192,159
+one_board,192,4353,136.562,192,158
+shared_random,192,3827,135.208,192,172
+solo,192,4350,132.578,192,156
+uniform,192,3902,134.547,192,174

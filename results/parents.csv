@@ -1,0 +1,5 @@
+flip_T,flip_Y,paternal,maternal,other,paternal_pct,hits_40pct,hits_5fold,passes_both,control_paternal_min,control_paternal_max
+0,0,20,1,2,86.956522,1,1,1,3,3
+0,1,14,7,2,60.869565,1,0,0,0,8
+1,0,7,14,2,30.434783,0,0,0,0,8
+1,1,1,20,2,4.347826,0,0,0,5,5

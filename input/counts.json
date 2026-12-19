@@ -1,0 +1,17 @@
+{
+  "case": 232,
+  "url": "https://conjectures.claude.com/genome-gazing/232",
+  "version": 1,
+  "steps": 32,
+  "fig4a": {
+    "Tifrunner": {"tests": 13, "paternal": 13, "maternal": 0},
+    "YH": {"tests": 10, "paternal": 7, "maternal": 1},
+    "control": {"tests": 85, "paternal": 3, "maternal": 5},
+    "unique_target_genes": 21,
+    "min_paternal_pct": 40,
+    "min_fold_over_maternal": 5
+  },
+  "fig4b": {"target_paired": 8, "target_both_biased": 8, "control_paired": 18, "control_both_biased": 3},
+  "fig3": {"tested": 98, "paternal": 64, "maternal": 1, "control_tested": 15480, "control_paternal": 295, "control_maternal": 317, "reexpressed_first_generation": 63},
+  "fig2": {"sibling_backcross_plants": 4, "half_methylated_regions": 641, "maternal_estimate_pct": 95, "paternal_estimate_pct": 6}
+}

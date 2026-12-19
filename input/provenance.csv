@@ -1,0 +1,7 @@
+panel,run,experiment,biosample,project,sample,material,development_as_recorded,experiment_url,biosample_url
+4,SRR31669366,SRX27031973,SAMN44698469,PRJNA1185251,T002,Tifrunner leaf,Time point 1,https://www.ncbi.nlm.nih.gov/sra/?term=SRR31669366,https://www.ncbi.nlm.nih.gov/biosample/SAMN44698469
+4 companion,SRR31669367,SRX27031972,SAMN44698534,PRJNA1185251,T001,Tifrunner shoot tip,Time point 1,https://www.ncbi.nlm.nih.gov/sra/?term=SRR31669367,https://www.ncbi.nlm.nih.gov/biosample/SAMN44698534
+4,SRR24825380,SRX20590487,SAMN35579334,PRJNA979813,YH12h_3,YH leaf,seedling stage,https://www.ncbi.nlm.nih.gov/sra/SRX20590487,https://www.ncbi.nlm.nih.gov/biosample/SAMN35579334
+3,SRR5409263,SRX2701553,SAMN06658944,PRJNA380954,IpaDur2_diploid_hybrid_rep3,hybrid leaf,age not applicable,https://www.ncbi.nlm.nih.gov/sra/?term=SRR5409263,https://www.ncbi.nlm.nih.gov/biosample/SAMN06658944
+3,SRR5409264,SRX2701554,SAMN06658943,PRJNA380954,IpaDur2_diploid_hybrid_rep2,hybrid leaf,age not applicable,https://www.ncbi.nlm.nih.gov/sra/?term=SRR5409264,https://www.ncbi.nlm.nih.gov/biosample/SAMN06658943
+3,SRR5409265,SRX2701555,SAMN06658942,PRJNA380954,IpaDur2_diploid_hybrid_rep1,hybrid leaf,age not applicable,https://www.ncbi.nlm.nih.gov/sra/?term=SRR5409265,https://www.ncbi.nlm.nih.gov/biosample/SAMN06658942
